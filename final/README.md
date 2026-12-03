@@ -12,6 +12,8 @@ An Arabic-first shopping assistant that turns everyday requests (Egyptian Arabic
 | Presentation (PDF copy) | [presentation/Shopping-Copilot-Graduation-Defense-2026-11-24.pdf](presentation/Shopping-Copilot-Graduation-Defense-2026-11-24.pdf) |
 | Demo video (4:22, 1080p) | [video/shopping-copilot-demo-2026-11-23.mp4](video/shopping-copilot-demo-2026-11-23.mp4) |
 | Infographic (one 16:9 slide, DEPI template) | [infographic/shopping-copilot-infographic.png](infographic/shopping-copilot-infographic.png) · [PDF](infographic/shopping-copilot-infographic.pdf) · [PowerPoint](infographic/shopping-copilot-infographic.pptx) |
+| Report 05: Testing and quality assurance (test plan, automated tests, bug reports) | [reports/05-testing-and-quality-assurance.pdf](reports/05-testing-and-quality-assurance.pdf) |
+| Report 06: User manual and technical documentation (architecture, schema, API, installation, deployment) | [reports/06-user-manual-and-technical-documentation.pdf](reports/06-user-manual-and-technical-documentation.pdf) |
 | Source code | [source/](source/) — start with [source/README.md](source/README.md) |
 
 ## Demo video

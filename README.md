@@ -34,6 +34,7 @@ The first three reports and their editable sources and original provenance remai
 - [Demo video](final/video/shopping-copilot-demo-2026-11-23.mp4), recorded on the deployed site with the real model.
 - [Infographic](final/infographic/shopping-copilot-infographic.png) ([PDF](final/infographic/shopping-copilot-infographic.pdf), [PowerPoint](final/infographic/shopping-copilot-infographic.pptx)): one 16:9 slide following the DEPI infographic template.
 - [Source code](final/source/README.md): the complete application, tests, evaluation suite and deployment code.
+- [Report 05: Testing and quality assurance](final/reports/05-testing-and-quality-assurance.pdf) and [Report 06: User manual and technical documentation](final/reports/06-user-manual-and-technical-documentation.pdf).
 
 ## 6 November submission
 
