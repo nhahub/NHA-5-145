@@ -8,7 +8,7 @@ An Arabic-first shopping assistant that turns everyday requests (Egyptian Arabic
 
 | Item | File |
 | --- | --- |
-| Presentation (PowerPoint, 20 slides for five presenters, with demo clips and Morph transitions) | [presentation/Shopping-Copilot-Graduation-Defense-2026-11-24.pptx](presentation/Shopping-Copilot-Graduation-Defense-2026-11-24.pptx) |
+| Presentation (PowerPoint, 22 slides for five presenters, with demo clips and Morph transitions) | [presentation/Shopping-Copilot-Graduation-Defense-2026-11-24.pptx](presentation/Shopping-Copilot-Graduation-Defense-2026-11-24.pptx) |
 | Presentation (PDF copy) | [presentation/Shopping-Copilot-Graduation-Defense-2026-11-24.pdf](presentation/Shopping-Copilot-Graduation-Defense-2026-11-24.pdf) |
 | Demo video (4:22, 1080p) | [video/shopping-copilot-demo-2026-11-23.mp4](video/shopping-copilot-demo-2026-11-23.mp4) |
 | Infographic (one 16:9 slide, DEPI template) | [infographic/shopping-copilot-infographic.png](infographic/shopping-copilot-infographic.png) · [PDF](infographic/shopping-copilot-infographic.pdf) · [PowerPoint](infographic/shopping-copilot-infographic.pptx) |
